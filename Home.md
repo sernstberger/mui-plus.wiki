@@ -7,6 +7,8 @@
 | TypeScript              | typescript                                           | Typed superset of JavaScript                            |
 | Yarn                    | yarn                                                 | Dependency management tool                             |
 | MUI                     | @mui/material, @mui/lab                               | React UI components library                             |
+| @mui/icons-material     | @mui/icons-material                                  | Material Design icons for MUI                           |
+| @mui/icons-material-outlined | @mui/icons-material-outlined                   | Outlined Material Design icons for MUI                 |
 | React Hook Forms        | react-hook-form                                      | Library for building forms with React                  |
 | NextAuth                | next-auth                                            | Authentication library for Next.js                     |
 | Auth0                   | auth0                                                | Third-party authentication and authorization service   |
@@ -20,6 +22,7 @@
 | Jest                    | jest                                                 | JavaScript testing framework                            |
 | React Testing Library   | @testing-library/react                               | Testing utility for React                               |
 | Date-fns                | date-fns                                             | Date and time utility library for JavaScript            |
+
 
 
 # Pages

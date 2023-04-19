@@ -1,3 +1,5 @@
+# Technologies
+
 | Technology        | Purpose                                               |
 | ----------------- | ----------------------------------------------------- |
 | React             | User interface library                                 |
@@ -18,3 +20,19 @@
 | Jest              | JavaScript testing framework                            |
 | React Testing Library | Testing utility for React                            |
 | Date-fns          | Date and time utility library for JavaScript            |
+
+# Pages
+
+| Page              | Purpose                                               |
+| ----------------- | ----------------------------------------------------- |
+| Home              | Landing page with featured rentals and search form     |
+| Search Results    | Displays search results based on user query            |
+| Rental Details    | Displays details about a specific rental               |
+| Login             | Allows users to log in to their account                 |
+| Sign Up           | Allows users to create a new account                    |
+| Profile           | Displays user profile and allows for editing            |
+| Booking           | Allows users to book a rental and provides confirmation |
+| Booking Details   | Displays details about a specific booking               |
+| Account Settings  | Allows users to change their account settings           |
+| Password Reset    | Allows users to reset their password                     |
+| Contact           | Displays contact information and form for inquiries     |
